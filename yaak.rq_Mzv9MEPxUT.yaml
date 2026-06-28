@@ -1,0 +1,34 @@
+type: http_request
+model: http_request
+id: rq_Mzv9MEPxUT
+createdAt: 2026-06-28T04:08:45.929115500
+updatedAt: 2026-06-28T04:14:00.611263
+workspaceId: wk_Kfa6jCRubi
+folderId: fl_jLc9caK9F7
+authentication: {}
+authenticationType: null
+body:
+  text: ''
+bodyType: null
+description: ''
+headers: []
+method: POST
+name: api/auth/sign-out
+sortPriority: 6000.0
+url: ${[ gatewayBase ]}/api/auth/sign-out
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

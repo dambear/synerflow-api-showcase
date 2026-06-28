@@ -3,7 +3,7 @@ model: environment
 id: ev_Arfokcquvq
 workspaceId: wk_Kfa6jCRubi
 createdAt: 2026-06-28T02:50:28.201632100
-updatedAt: 2026-06-28T03:16:35.589423600
+updatedAt: 2026-06-28T03:36:28.124651200
 name: Global Variables
 public: true
 base: true
@@ -22,9 +22,5 @@ variables:
   name: tenant
   value: tenant-2-connection
   id: fIVWgpgfMH
-- enabled: false
-  name: X-Tenant-Id
-  value: ''
-  id: 05MmSGx4FW
 color: null
 sortPriority: 0.0

@@ -2,7 +2,7 @@ type: http_request
 model: http_request
 id: rq_wtiNxCBfwe
 createdAt: 2026-06-28T03:08:52.036120600
-updatedAt: 2026-06-28T03:12:42.531636500
+updatedAt: 2026-06-28T04:51:01.205508
 workspaceId: wk_Kfa6jCRubi
 folderId: fl_jLc9caK9F7
 authentication: {}
@@ -22,9 +22,9 @@ headers:
   value: application/json
   id: 0Ja4wzMxP2
 method: POST
-name: ''
-sortPriority: -1782615876334.0
-url: '{${[ gatewayBase ]}]/api/auth/sign-up/email'
+name: api/auth/sign-up/email
+sortPriority: 1000.0
+url: ${[ gatewayBase ]}/api/auth/sign-up/email
 urlParameters: []
 settingSendCookies:
   enabled: false

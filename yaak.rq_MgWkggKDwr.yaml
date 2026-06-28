@@ -1,0 +1,37 @@
+type: http_request
+model: http_request
+id: rq_MgWkggKDwr
+createdAt: 2026-06-28T04:29:28.780727100
+updatedAt: 2026-06-28T04:30:06.650888800
+workspaceId: wk_Kfa6jCRubi
+folderId: fl_LYRrugAKA3
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: graphql
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: HPpaaJBD37
+method: POST
+name: orgTenant
+sortPriority: 0.0
+url: ${[ synerflowBase ]}/graphql
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

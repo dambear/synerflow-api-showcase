@@ -1,0 +1,41 @@
+type: http_request
+model: http_request
+id: rq_exVMpoEdzk
+createdAt: 2026-06-28T04:18:35.449505400
+updatedAt: 2026-06-28T04:33:08.882794900
+workspaceId: wk_Kfa6jCRubi
+folderId: fl_jLc9caK9F7
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "invitationId": "MUlrp3IsIcqWFMwb5xKwSevKbD45mGWM"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: NSTTzB8MHI
+method: POST
+name: api/auth/organization/accept-invitation
+sortPriority: 7000.001
+url: ${[ gatewayBase ]}/api/auth/organization/accept-invitation
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0
