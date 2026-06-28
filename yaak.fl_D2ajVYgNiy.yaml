@@ -2,9 +2,9 @@ type: folder
 model: folder
 id: fl_D2ajVYgNiy
 createdAt: 2026-06-28T02:51:18.346228800
-updatedAt: 2026-06-28T02:51:43.947649900
+updatedAt: 2026-06-28T03:22:19.806785100
 workspaceId: wk_Kfa6jCRubi
-folderId: null
+folderId: fl_zJqzxLPGvi
 authentication: {}
 authenticationType: null
 description: ''

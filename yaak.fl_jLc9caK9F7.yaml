@@ -1,16 +1,16 @@
 type: folder
 model: folder
-id: fl_or3isqv5Cf
-createdAt: 2026-06-28T02:51:54.018681400
-updatedAt: 2026-06-28T02:52:09.058318900
+id: fl_jLc9caK9F7
+createdAt: 2026-06-28T03:08:37.804928400
+updatedAt: 2026-06-28T03:08:37.804929
 workspaceId: wk_Kfa6jCRubi
-folderId: fl_D2ajVYgNiy
+folderId: null
 authentication: {}
 authenticationType: null
 description: ''
 headers: []
-name: query
-sortPriority: 1000.0
+name: gateway
+sortPriority: -1782616117802.0
 settingSendCookies:
   enabled: false
   value: true

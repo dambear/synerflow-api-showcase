@@ -1,15 +1,15 @@
 type: folder
 model: folder
-id: fl_5YwaQBu5ca
-createdAt: 2026-06-28T02:51:54.005154700
-updatedAt: 2026-06-28T02:52:05.066171
+id: fl_5HbixLjcuy
+createdAt: 2026-06-28T03:02:56.735605200
+updatedAt: 2026-06-28T03:15:21.977544800
 workspaceId: wk_Kfa6jCRubi
-folderId: fl_D2ajVYgNiy
+folderId: fl_FYK64t7gyL
 authentication: {}
 authenticationType: null
 description: ''
 headers: []
-name: core
+name: user
 sortPriority: 0.0
 settingSendCookies:
   enabled: false

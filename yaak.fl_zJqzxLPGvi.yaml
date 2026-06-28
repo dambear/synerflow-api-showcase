@@ -1,16 +1,24 @@
 type: folder
 model: folder
-id: fl_VKWj4PeWS8
-createdAt: 2026-06-28T02:51:05.568105600
-updatedAt: 2026-06-28T02:51:14.378073800
+id: fl_zJqzxLPGvi
+createdAt: 2026-06-28T03:06:53.136365600
+updatedAt: 2026-06-28T03:16:44.012191500
 workspaceId: wk_Kfa6jCRubi
-folderId: fl_FYK64t7gyL
+folderId: null
 authentication: {}
 authenticationType: null
 description: ''
-headers: []
-name: query
-sortPriority: 0.0
+headers:
+- enabled: true
+  name: X-Tenant-Id
+  value: ${[ tenant ]}
+  id: DcPP5FwEPg
+- enabled: true
+  name: ''
+  value: ''
+  id: eQjBmIeUjC
+name: tenant
+sortPriority: 1000.0
 settingSendCookies:
   enabled: false
   value: true

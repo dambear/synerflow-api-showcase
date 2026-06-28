@@ -1,0 +1,67 @@
+type: http_request
+model: http_request
+id: rq_PcRZE5umfz
+createdAt: 2026-06-28T03:04:36.336725400
+updatedAt: 2026-06-28T03:21:59.439148500
+workspaceId: wk_Kfa6jCRubi
+folderId: fl_5HbixLjcuy
+authentication: {}
+authenticationType: null
+body:
+  query: |
+    query Tenant {
+      tenant {
+        user {
+          paginatedUsers(pagination: { sortBy: null }) {
+            pageInfo {
+              startCursor
+              endCursor
+              hasNextPage
+              hasPreviousPage
+              totalCount
+            }
+            edges {
+              cursor
+              node {
+                id
+                gatewayUserId
+                isSystem
+                employeeInfoId
+                roleClassificationId
+                createdAt
+                updatedAt
+                deletedAt
+              }
+            }
+          }
+        }
+      }
+    }
+  variables: ''
+bodyType: graphql
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: ZCBGdmzjDm
+method: POST
+name: paginatedUsers
+sortPriority: 0.0
+url: ${[ synerflowBase ]}/graphql
+urlParameters: []
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0

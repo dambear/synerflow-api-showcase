@@ -1,16 +1,16 @@
 type: folder
 model: folder
-id: fl_tLe5QXqQfw
-createdAt: 2026-06-28T02:51:48.299701500
-updatedAt: 2026-06-28T02:51:48.299702200
+id: fl_thMKbiDEYK
+createdAt: 2026-06-28T03:06:49.191602600
+updatedAt: 2026-06-28T03:07:32.481295600
 workspaceId: wk_Kfa6jCRubi
-folderId: fl_FYK64t7gyL
+folderId: null
 authentication: {}
 authenticationType: null
 description: ''
 headers: []
 name: core
-sortPriority: -1782615108298.0
+sortPriority: 0.0
 settingSendCookies:
   enabled: false
   value: true
