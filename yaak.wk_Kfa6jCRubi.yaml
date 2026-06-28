@@ -1,0 +1,17 @@
+type: workspace
+model: workspace
+id: wk_Kfa6jCRubi
+createdAt: 2026-06-28T02:50:27.981959700
+updatedAt: 2026-06-28T02:50:27.984363900
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: SynerFlow
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0
+settingDnsOverrides: []
+settingSendCookies: true
+settingStoreCookies: true

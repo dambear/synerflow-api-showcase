@@ -1,0 +1,28 @@
+type: folder
+model: folder
+id: fl_FYK64t7gyL
+createdAt: 2026-06-28T02:51:12.154918400
+updatedAt: 2026-06-28T02:51:35.417648800
+workspaceId: wk_Kfa6jCRubi
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: query
+sortPriority: 0.0
+settingSendCookies:
+  enabled: false
+  value: true
+settingStoreCookies:
+  enabled: false
+  value: true
+settingValidateCertificates:
+  enabled: false
+  value: true
+settingFollowRedirects:
+  enabled: false
+  value: true
+settingRequestTimeout:
+  enabled: false
+  value: 0
